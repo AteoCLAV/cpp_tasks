@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\tasks\\list_3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E0B6A100-FA75-4E93-A5B6-979443DB08D9}|list_3\\list_3.vcxproj|D:\\tasks\\list_3\\list_3\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E0B6A100-FA75-4E93-A5B6-979443DB08D9}|list_3\\list_3.vcxproj|solutionrelative:list_3\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "D:\\tasks\\list_3\\list_3\\main.cpp",
+              "RelativeDocumentMoniker": "list_3\\main.cpp",
+              "ToolTip": "D:\\tasks\\list_3\\list_3\\main.cpp",
+              "RelativeToolTip": "list_3\\main.cpp",
+              "ViewState": "AgIAACsBAAAAAAAAAADwv04BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-24T13:32:54.842Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
